@@ -1,0 +1,4 @@
+.venv312/
+.vscode/
+__pycache__/
+backend_test_homework/
